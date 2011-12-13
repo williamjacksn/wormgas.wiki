@@ -1,6 +1,6 @@
 # Commands
 
-* [`!8ball`](8ball)
+* [`!8ball`](wiki/8ball)
 * [`!config`](config)
 * [`!election`](election)
 * [`!flip`](flip)
