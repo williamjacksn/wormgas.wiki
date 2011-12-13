@@ -1,7 +1,7 @@
 # Commands
 
 * [`!8ball`](wiki/8ball)
-* [`!config`](config)
+* [`!config`](wiki/config)
 * [`!election`](election)
 * [`!flip`](flip)
 * [`!forum`](forum)
