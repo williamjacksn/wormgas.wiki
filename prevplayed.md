@@ -4,7 +4,7 @@ You must specify a Rainwave radio channel code. For example, to see what just fi
 
     !prevplayed game
 
-Rainwave keeps track of the last three songs played. To look further into the past, add a number (0, 1, or 2) as the second argument. Leaving off the number is the same as specifying `0` as the second argument.
+Rainwave keeps track of the last three songs played. To look further into the past, add a number (`0`, `1`, or `2`) as the second argument. Leaving off the number is the same as specifying `0` as the second argument.
 
     !prevplayed game 2
 
