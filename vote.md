@@ -8,4 +8,8 @@ Use [`!election`](election) see which number (1, 2, or 3) is assigned to which s
 
     !vote game 1
 
+The short form of this command:
+
+    !vtgame 1
+
 wormgas will respond with a private message stating whether your vote was accepted or not.
