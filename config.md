@@ -10,7 +10,7 @@ to see how long the `!8ball` cooldown timer is:
 
     !config wait:8ball
 
-To change a setting, specify a new value as a third argument. For example, to
+To change a setting, specify a new value as a second argument. For example, to
 change the `!8ball` cooldown timer to 60 seconds:
 
     !config wait:8ball 60
