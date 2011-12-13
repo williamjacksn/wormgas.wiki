@@ -1,0 +1,11 @@
+Use `!nowplaying` to see what is currently playing on the radio.
+
+You must specify a Rainwave radio channel code. For example, to see what is currently playing on the Game channel:
+
+    !nowplaying game
+
+The short form of this command:
+
+    !npgame
+
+This command can only be used in the public channel once per song. If you use the command publicly and it has already been used during the currently playing song, wormgas will send you a private message in response to your command. If you use the command in a private message with wormgas, this restriction does not apply.
