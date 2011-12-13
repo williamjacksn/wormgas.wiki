@@ -1,1 +1,28 @@
-Welcome to the wormgas wiki!
+# Commands
+
+* `!8ball`
+* `!config`
+* `!election`
+* `!flip`
+* `!forum`
+* `!help`
+* `!id`
+* `!key`
+* `!lookup`
+* `!lstats`
+* `!newmusic`
+* `!nowplaying`
+* `!paper`
+* `!prevplayed`
+* `!rate`
+* `!request`
+* `!restart`
+* `!rock`
+* `!roll`
+* `!rps`
+* `!scissors`
+* `!stats`
+* `!stop`
+* `!unrated`
+* `!ustats`
+* `!vote`
