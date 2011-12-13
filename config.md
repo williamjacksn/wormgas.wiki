@@ -20,6 +20,6 @@ join response for a particular IRC nickname:
 
     !config joinresponse:William -1
 
-Only administrators with a privlevel greater than or equal to 2 can use the
+Only administrators with a [privlevel](privlevel) greater than or equal to 2 can use the
 `!config` command. The command can be used in the public channel or in a private
 message, but wormgas will always respond with a private message.
