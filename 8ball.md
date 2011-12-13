@@ -2,7 +2,7 @@ You can simulate the responses of a [Magic 8-Ball][0] with this command:
 
     !8ball
 
-This command is subject to a cooldown timer when used in the #rainwave channel.
+This command is subject to a cooldown timer when used in the public channel.
 If you use the command publicly and the cooldown timer is in effect, wormgas
 will send you a private message in response to your command.
 
