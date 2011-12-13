@@ -9,7 +9,6 @@ will send you a private message in response to your command.
 If you use the command in a private message with wormgas, no cooldown timer
 applies.
 
-An administrator can configure the cooldown timer with `[!config](config)
-wait:8ball`.
+An administrator can configure the cooldown timer with [`!config wait:8ball`](config).
 
 [0]: http://en.wikipedia.org/wiki/Magic_8-Ball
