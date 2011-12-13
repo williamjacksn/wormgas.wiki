@@ -1,6 +1,6 @@
 Use the `!vote` command to vote in the current election on the radio.
 
-If your IRC nickname is not the same as your Rainwave username, you must link your IRC nickname with your Rainwave account (using [`!id`](id)) before you can `!vote`.
+If your IRC nickname is not the same as your Rainwave username, you must link your IRC nickname with your Rainwave account (using [`!id`](id)) before you can vote.
 
 You must also link your Rainwave API Key (using [`!key`](key)), even if your IRC nickname and Rainwave username are the same.
 
