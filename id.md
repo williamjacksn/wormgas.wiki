@@ -1,0 +1,1 @@
+If your usual IRC nickname is different from the username you registered on the Rainwave forums, you can use the `!id` command to link your IRC nickname to your Rainwave account.
