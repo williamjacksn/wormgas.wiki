@@ -13,6 +13,6 @@ API Key with this command:
 
     !key show
 
-You can remove unlink your API Key with this command:
+You can remove or unlink your API Key with this command:
 
     !key drop
