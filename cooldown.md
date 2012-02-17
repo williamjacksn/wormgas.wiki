@@ -14,7 +14,7 @@ To remove an individual song from a cooldown group, use:
 
     !cooldown drop song [song_id] [cdg_name]
 
-If you do not specify a cooldown group name to the `drop` command, the song or album will be removed from all cooldown groups.
+If you do not specify a cooldown group name to the `drop` action, the song or album will be removed from all cooldown groups.
 
 You can find song and album ids using the [`!lookup`](lookup) command.
 
