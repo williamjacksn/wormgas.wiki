@@ -2,6 +2,7 @@
 
 * [`!8ball`](wiki/8ball)
 * [`!config`](wiki/config)
+* [`!cooldown`](wiki/cooldown)
 * [`!election`](wiki/election)
 * [`!flip`](wiki/flip)
 * [`!forum`](wiki/forum)
