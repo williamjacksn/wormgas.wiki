@@ -6,7 +6,7 @@ The search term is not case sensitive and can include spaces and punctuation. Fo
 
     !lookup cover song dr. w
 
-wormgas will only provide up to 10 search results. If your search returned more than 10 results, wormgas will mention how many results he did not show and encourage you to be more specific.
+You can see up to 10 search results with each use of `!lookup`. If your search returned more than 10 results, wormgas will mention how many results he did not show and encourage you to be more specific.
 
 You can use the short form `!lu[channel]` instead of `!lookup [channel]`.
 
