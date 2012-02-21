@@ -7,6 +7,7 @@
 * [`!flip`](wiki/flip)
 * [`!forum`](wiki/forum)
 * [`!help`](wiki/help)
+* [`!history`](wiki/history)
 * [`!id`](wiki/id)
 * [`!key`](wiki/key)
 * [`!lookup`](wiki/lookup)
