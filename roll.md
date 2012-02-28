@@ -2,6 +2,8 @@ Use the `!roll` command to simulate rolling dice. With no arguments, wormgas wil
 
     !roll 5d6
 
+The maximum number for either sides or dice is 100.
+
 This command is subject to a cooldown timer when used in the public channel. If you use the command publicly and the cooldown timer is in effect, wormgas will send you a private message in response to your command.
 
 If you use the command in a private message with wormgas, no cooldown timer applies.
