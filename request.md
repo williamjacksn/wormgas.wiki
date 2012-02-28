@@ -1,4 +1,4 @@
-User the `!request` command to add a song to your request queue.
+Use the `!request` command to add a song to your request queue.
 
 If your IRC nickname is not the same as your Rainwave username, you must link your IRC nickname with your Rainwave account (using [`!id`](id)) before you can vote.
 
