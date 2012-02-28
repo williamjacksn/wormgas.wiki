@@ -1,0 +1,1 @@
+An administrator with [privlevel](privlevel) greater than or equal to 2 can use the `!restart` command to restart wormgas.
