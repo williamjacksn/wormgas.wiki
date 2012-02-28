@@ -1,0 +1,1 @@
+An administrator with [privlevel](privlevel) greater than or equal to 2 can use the `!stop` command to shut down wormgas.
