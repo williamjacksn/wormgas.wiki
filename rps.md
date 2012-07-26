@@ -21,7 +21,7 @@ Use `!rps reset` to reset your record and delete you game history. There is no c
 
 Use `!rps who` to see a list of known players.
 
-An administrator with [privlevel](privlevel) greater than or equal to 2 can use `!rps rename` to reassign stats and game history from one nick to another. For example, if a player used two different nicks and wants to combine the record and statistics for both nicks, an administrators can do so with this command.
+An half-operator, operator, or owner can use `!rps rename` to reassign stats and game history from one nick to another. For example, if a player used two different nicks and wants to combine the record and statistics for both nicks, an administrator can do so with this command.
 
     !rps rename oldnick newnick
 
