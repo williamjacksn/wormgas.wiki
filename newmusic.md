@@ -2,4 +2,4 @@ An administrator can use the `!newmusic` command to have wormgas announce the th
 
     !newmusic game
 
-wormgas will automatically check for new music periodically, and announce new songs as they are discovered. An administrator can use [`!config  timeout:musiccheck`](config) to configure how often wormgas checks for new music.
+wormgas will automatically check for new music periodically, and announce new songs as they are discovered. An administrator can use [`!set timeout:musiccheck`](set) to configure how often wormgas checks for new music.
