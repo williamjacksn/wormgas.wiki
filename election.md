@@ -12,4 +12,8 @@ The short form of this command:
 
     !elgame
 
+If you are currently tuned in to a channel and your IRC nick matches your Rainwave username (or you have associated your IRC nick to your Rainwave account with [`id`](id)), you can omit the channel code:
+
+    !el
+
 This command can only be used in the public channel once per song. If you use the command publicly and it has already been used during the currently playing song, wormgas will send you a private message in response to your command. If you use the command in a private message with wormgas, this restriction does not apply.
