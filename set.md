@@ -1,4 +1,4 @@
-An administrator can use the `!set` command to see and change many settings that affect how wormgas operates. Use the command with no arguments to see all available settings:
+An administrator can use the `!set` command to see and change many settings that affect how wormgas operates. Use the command with no arguments to see [all available settings](config-reference):
 
     !set
 
