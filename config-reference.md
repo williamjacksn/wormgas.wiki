@@ -118,9 +118,6 @@ Message to send to the IRC server when quitting.
 `np:<channel>`  
 Where `<channel>` is an integer, these entries allow the bot to determine when the [`!nowplaying`](nowplaying) command has been called more than once during the same song. The bot manages these entries automatically.
 
-`ping_timeout`  
-If set to anything, the bot restarted itself because it did not receive a ping from the IRC server for the duration specified in `timeout:ping`.
-
 `pp:<channel>:<index>`  
 Where `<channel>` and `<index>` are both integers, these entries allow the bot to determine when the [`!prevplayed`](prevplayed) command has been called more than once during the same song. The bot manages these entries automatically.
 
@@ -135,9 +132,6 @@ Number of seconds to wait between checks for new posts on the forum.
 
 `timeout:musiccheck`  
 Number of seconds to wait between checks for new music added to the radio.
-
-`timeout:ping`  
-Number of seconds to wait for a ping from the IRC server before automatically restarting. When `timeout:ping` is exceeded, the bot suspects there is a problem with the connection to the IRC server.
 
 `wait:8ball`  
 Number of seconds to wait, after responding to the [`!8ball`](8ball) command in the public channel, before responding again.
