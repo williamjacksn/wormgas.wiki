@@ -1,5 +1,3 @@
-### This command is planned and has not been implemented yet.
-
 A music manager can use `!ph` to manage a Power Hour planning list.
 
 `!ph list` `!ph ls` - show all songs in the Power Hour planning list.
