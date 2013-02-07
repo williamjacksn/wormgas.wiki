@@ -1,4 +1,4 @@
-A music manager can use `!ph` to manage a Power Hour planning list.
+A music manager can use `!ph` to manage a Power Hour planning list. A planning list is linked to an IRC nick; each manager has his own list, and if he changes nicks he will not see his list.
 
 `!ph list` `!ph ls` - show all songs in the Power Hour planning list.
 
