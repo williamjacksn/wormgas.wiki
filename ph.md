@@ -2,7 +2,7 @@ A music manager can use `!ph` to manage a Power Hour planning list. A planning l
 
 `!ph list` `!ph ls` - show all songs in the Power Hour planning list.
 
-`!ph addsong [song_id]` `!ph as [song_id]` - add a song to the list.
+`!ph addsong [song_id]` `!ph add [song_id]` `!ph as [song_id]` - add a song to the list.
 
 `!ph addalbum [album_id]` `!ph aa [album_id]` - add all songs in an album to the list.
 
