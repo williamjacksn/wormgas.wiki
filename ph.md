@@ -6,7 +6,7 @@ A music manager can use `!ph` to manage a Power Hour planning list.
 
 `!ph addalbum [album_id]` `!ph aa [album_id]` - add all songs in an album to the list.
 
-`!ph remove [song_id]` `!ph rm [song_id]` - remove a song form the list.
+`!ph remove [song_id]` `!ph rm [song_id]` - remove a song from the list.
 
 `!ph clear` `!ph cl` - remove all songs from the list.
 
