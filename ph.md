@@ -6,7 +6,9 @@ A music manager can use `!ph` to manage a Power Hour planning list. A planning l
 
 `!ph addalbum [album_id]` `!ph aa [album_id]` - add all songs in an album to the list.
 
-`!ph remove [song_id]` `!ph rm [song_id]` - remove a song from the list.
+`!ph removesong [song_id]` `!ph rs [song_id]` `!ph remove [song_id]` `!ph rm [song_id]` - remove a song from the list.
+
+`!ph removealbum [album_id]` `!ph ra [album_id]` - remove all songs in an album from the list.
 
 `!ph clear` `!ph cl` - remove all songs from the list.
 
@@ -14,16 +16,12 @@ A music manager can use `!ph` to manage a Power Hour planning list. A planning l
 
 `!ph down [song_id]` `!ph dn [song_id]` - move a song down in the list.
 
+`!ph length` `!ph len` - show number of songs and total running time of the list.
+
 `!ph go [chan]` - start the Power Hour on a specific channel.
 
 ---
 
 ### Planned functionality
-
-Change all outputs to include album_id
-
-`!ph removealbum [album_id]` `!ph ra [album_id]` - remove all songs in an album from the list.
-
-`!ph length` `!ph len` - show number of songs and total running time of the list.
 
 `!ph pause` - recall songs currently queued to play on the radio and put them back in the list (at the top).
