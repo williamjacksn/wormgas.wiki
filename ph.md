@@ -20,8 +20,4 @@ A music manager can use `!ph` to manage a Power Hour planning list. A planning l
 
 `!ph go [chan]` - start the Power Hour on a specific channel.
 
----
-
-### Planned functionality
-
-`!ph pause` - recall songs currently queued to play on the radio and put them back in the list (at the top).
+`!ph pause [chan]` - recall songs currently queued to play on the radio and put them back in the list (at the top).
