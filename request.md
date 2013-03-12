@@ -12,7 +12,7 @@ Use the [`!lookup`](lookup) or [`!unrated`](unrated) commands to find the `song_
 
 wormgas will respond with a private message stating whether your request was accepted or not.
 
-Use `!rq unrated` to quickly request any unrated songs, ad `!rq fav` to quickly request many favourite songs.
+Use `!rq unrated` to quickly request any unrated songs, and `!rq fav` to quickly request many favourite songs.
 
 If you want to stay tuned in but do not want your requests to play, use `!rq stash` to stash them with wormgas and remove them from your request queue. You can think of this as "pausing" your queue. You will forfeit your place in the request line if you do this.
 
