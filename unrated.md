@@ -2,7 +2,7 @@ Use the `!unrated` command to find songs that you have not yet rated. Specify a 
 
     !unrated ocr 6
 
-wormgas will include the `song_id` in the response, which you can then use with the [`!request`](request) command to add a song to your request queue.
+wormgas will include the `song_id` in the response, which you can then use with the [`!rq`](request) command to add a song to your request queue.
 
 If an unrated song is currently in cooldown, wormgas will also mention how long until the song becomes available.
 
