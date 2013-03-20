@@ -6,7 +6,7 @@ You must also link your Rainwave API Key (using [`!key`](key)), even if your IRC
 
 You must be tuned in to request.
 
-Use the [`!lookup`](lookup) or [`!unrated`](unrated) commands to find the `song_id` of the song you want to request. Request a song by specifying the `song_id`.
+Use the [`!lookup`](lookup), [`!fav`](fav), or [`!unrated`](unrated) commands to find the `song_id` of the song you want to request. Request a song by specifying the `song_id`.
 
     !rq 965
 
