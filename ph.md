@@ -14,6 +14,8 @@ A music manager can use `!ph` to manage a Power Hour planning list. A planning l
 
 `!ph clear` `!ph cl` - remove all songs from the list.
 
+`!ph shuffle` `!ph sh` - randomize the songs in the list.
+
 `!ph up [song_id]` - move a song up in the list.
 
 `!ph down [song_id]` `!ph dn [song_id]` - move a song down in the list.
