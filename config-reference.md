@@ -91,6 +91,9 @@ A Unix timestamp representing the last time the bot responded to the [`!stats`](
 `lasttime:ustats`  
 A Unix timestamp representing the last time the bot responded to the [`!ustats`](ustats) command in the public channel. The bot manages this entry automatically.
 
+`lasttime:wa`  
+A Unix timestamp representing the last time the bot responded to the [`!wa`](wa) command in the public channel. The bot manages this entry automatically.
+
 `maxid:<channel>`  
 Where `<channel>` is an integer, these entries represent the id of the song most recently added to the radio and announced in the channel. The bot manages this entry automatically.
 
@@ -133,6 +136,9 @@ Number of seconds to wait between checks for new posts on the forum.
 `timeout:musiccheck`  
 Number of seconds to wait between checks for new music added to the radio.
 
+`wa:apikey`  
+A [Wolfram Alpha AppID](https://developer.wolframalpha.com/portal/myapps/).
+
 `wait:8ball`  
 Number of seconds to wait, after responding to the [`!8ball`](8ball) command in the public channel, before responding again.
 
@@ -156,6 +162,9 @@ Number of seconds to wait, after responding to the [`!stats`](stats) command in 
 
 `wait:ustats`  
 Number of seconds to wait, after responding to the [`!ustats`](ustats) command in the public channel, before responding again.
+
+`wait:wa`  
+Number of seconds to wait, after responding to the [`!wa`](wa) command in the public channel, before responding again.
 
 `who_stopped_me`  
 The IRC nick of the admin who last used [`!restart`](restart) or [`!stop`](stop).
