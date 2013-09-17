@@ -1,6 +1,7 @@
 Use the `!wa` command to send a query to Wolfram Alpha:
 
-    !roll 5d6
+    <William> !wa population of texas  
+    <wormgas> 25.67 million people  (2012)
 
 This command is subject to a cooldown timer when used in the public channel. If you use the command publicly and the cooldown timer is in effect, wormgas will send you a private message in response to your command.
 
