@@ -6,8 +6,6 @@ The search term is not case sensitive and can include spaces and punctuation. Fo
 
     !lookup cover song dr. w
 
-You can see up to 10 search results with each use of `!lookup`. If your search returned more than 10 results, wormgas will mention how many results he did not show and encourage you to be more specific.
-
 You can use the short form `!lu[channel]` instead of `!lookup [channel]`.
 
 The command can be used in the public channel or in a private message, but wormgas will always respond with a private message.
