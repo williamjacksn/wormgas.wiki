@@ -1,6 +1,7 @@
 # Commands
 
-### [`!8ball`](wiki/8ball)  [`!flip`](wiki/flip) [`!forum`](wiki/forum) [`!help`](wiki/help) [`!id`](wiki/id) [`!key`](wiki/key)  [`!newmusic`](wiki/newmusic) [`!nowplaying`](wiki/nowplaying) [`!np`](wiki/nowplaying)  [`!paper`](wiki/rps) [`!ph`](wiki/ph) [`!pp`](wiki/prevplayed) [`!prevplayed`](wiki/prevplayed) [`!restart`](wiki/restart) [`!rock`](wiki/rps) [`!roll`](wiki/roll) [`!rps`](wiki/rps) [`!scissors`](wiki/rps) [`!set`](wiki/set) [`!stop`](wiki/stop) [`!unrated`](wiki/unrated) [`!unset`](wiki/set)[`!vote`](wiki/vote) [`!wa`](wiki/wa)
+### [`!8ball`](wiki/8ball)  [`!flip`](wiki/flip) [`!forum`](wiki/forum) [`!help`](wiki/help) [`!id`](wiki/id) [`!key`](wiki/key)  [`!newmusic`](wiki/newmusic) [`!nowplaying`](wiki/nowplaying) [`!np`](wiki/nowplaying)  [`!paper`](wiki/rps) [`!ph`](wiki/ph) [`!pp`](wiki/prevplayed) [`!prevplayed`](wiki/prevplayed) [`!restart`](wiki/restart) [`!rock`](wiki/rps) [`!roll`](wiki/roll) [`!rps`](wiki/rps) [`!rq`](wiki/request)* [`!scissors`](wiki/rps) [`!set`](wiki/set) [`!stop`](wiki/stop) [`!unrated`](wiki/unrated) [`!unset`](wiki/set)[`!vote`](wiki/vote) [`!wa`](wiki/wa) 
+*partially restored
 
 # Currently Non-functional (Historical) Commands
 
