@@ -14,8 +14,8 @@ wormgas will respond with a private message stating whether your request was acc
 
 Use `!rq unrated` to quickly request many unrated songs, and `!rq fav` to quickly request many favourite songs. If you only want to request a certain number of unrated or favourite songs, specify a limit: `!rq unrated 2`.
 
-If you want to stay tuned in but do not want your requests to play, use `!rq stash` to stash them with wormgas and remove them from your request queue. You can think of this as "pausing" your queue. You will forfeit your place in the request line if you do this.
+If you want to stay tuned in but do not want your requests to play, use `!rq pause` to pause your request queue.
 
-To "resume" your request queue, use `!rq loadstash`.
+To resume your request queue, use `!rq resume`.
 
-Use `!rq showstash` to inspect the stash and `!rq clearstash` to clear it.
+Use `!rq clear` to remove all songs from your request queue.
