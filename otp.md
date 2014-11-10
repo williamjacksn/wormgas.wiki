@@ -1,1 +1,0 @@
-A music manager can use `!otp` to see a list of all One-Time Play songs that are currently queued across all channels.
