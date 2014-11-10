@@ -8,7 +8,7 @@ The short form of this command:
 
     !nxgame
 
-If you are currently tuned in to a channel and your IRC nick matches your Rainwave username (or you have associated your IRC nick to your Rainwave account with [`id`](id)), you can omit the channel code:
+If you are currently tuned in to a channel and your IRC nick matches your Rainwave username (or you have associated your IRC nick to your Rainwave account with [`!id`](id)), you can omit the channel code:
 
     !nx
 
