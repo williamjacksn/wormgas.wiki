@@ -4,7 +4,7 @@ You must specify a Rainwave radio channel code. For example, to see what just fi
 
     !prevplayed game
 
-Rainwave keeps track of the last three songs played. To look further into the past, add a number (`0`, `1`, or `2`) as the second argument. Leaving off the number is the same as specifying `0` as the second argument.
+Rainwave keeps track of the last three songs played. To look further into the past, add a number (`0`, `1`, `2`, `3`, or `4`) as the second argument. Leaving off the number is the same as specifying `0` as the second argument.
 
     !prevplayed game 2
 
@@ -16,4 +16,4 @@ This command can only be used in the public channel once per song. If you use th
 
 ### Related commands
 
-To see what is currently playing on the radio, use the [`!nowplaying`](nowplaying) command.
+To see what is currently playing on the radio, use the [`!nowplaying`](nowplaying) command. To see what is coming up next, use the [`!next`](next) command.
