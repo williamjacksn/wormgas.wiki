@@ -10,7 +10,7 @@ The short form of this command:
 
 Output is in the form:
 
-    Now playing on the {channel_name} channel: {album} // {title} // {artist} [ url ] (# votes, # ratings, rated #, requested by {requester})
+    Now playing on the {channel_name} channel: {album} // {title} // {artist} [ url ] (# votes, rated #, requested by {requester})
 
 This command can only be used in the public channel once per song. If you use the command publicly and it has already been used during the currently playing song, wormgas will send you a private message in response to your command. If you use the command in a private message with wormgas, this restriction does not apply.
 
