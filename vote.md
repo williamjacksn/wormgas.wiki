@@ -4,12 +4,12 @@ If your IRC nickname is not the same as your Rainwave username, you must link yo
 
 You must also link your Rainwave API Key (using [`!key`](key)), even if your IRC nickname and Rainwave username are the same.
 
-Use the [`!election`](election) command to see which number (1, 2, or 3) is assigned to which song in the election, then vote by specifying the Rainwave radio channel code and song number:
+Use the [`!next`](next) command to see which number is assigned to which song in the election, then vote by specifying the song number:
 
-    !vote game 1
+    !vote 1
 
 The short form of this command:
 
-    !vtgame 1
+    !vt1
 
 wormgas will respond with a private message stating whether your vote was accepted or not.
