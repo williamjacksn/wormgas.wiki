@@ -16,4 +16,4 @@ This command can only be used in the public channel once per song. If you use th
 
 ### Related commands
 
-To see what was previously playing on the radio, use the [`!prevplayed`](prevplayed) command.
+To see what was previously playing on the radio, use the [`!prevplayed`](prevplayed) command. To see what is coming up next, use the [`!next`](next) command.
