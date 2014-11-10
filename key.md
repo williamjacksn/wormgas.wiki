@@ -1,6 +1,6 @@
 wormgas supports many commands that you can use to interact with the radio.
 Before you can use these commands, you need a Rainwave API Key. Visit
-<http://rainwave.cc/auth/> to generate a Rainwave API Key. Your API Key is 10
+<http://rainwave.cc/keys/> to generate a Rainwave API Key. Your API Key is 10
 digits long and can contain letters and numbers.
 
 If your API Key is
