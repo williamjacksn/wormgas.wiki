@@ -9,7 +9,7 @@
 *   [`config`](wiki/config)
     *   [`!set`](wiki/set)
     *   [`!unset`](wiki/set)
-*   [`eight_ball`](wiki/eight_ball)
+*   [`eight_ball`](wiki/8ball)
     *   [`!8ball`](wiki/8ball)
 *   [`flip`](wiki/flip)
     *   [`!flip`](wiki/flip)
