@@ -1,12 +1,16 @@
-Use the `!flip` command to simulate a coin toss. wormgas will respond with `Heads!` or `Tails!`.
+The `flip` plugin provides the `!flip` command.
 
-    !flip
+Use the `!flip` command to simulate a coin toss. Wormgas will respond with `Heads!` or `Tails!`.
 
-This command is subject to a cooldown timer when used in the public channel.
-If you use the command publicly and the cooldown timer is in effect, wormgas
+    <William> !flip  
+    <wormgas> Heads!
+
+This command is subject to a waiting period when used in the public channel.
+If you use the command publicly during the waiting period, Wormgas
 will send you a private message in response to your command.
 
-If you use the command in a private message with wormgas, no cooldown timer
-applies.
+If you use the command in a private message with Wormgas, the waiting period does not apply.
 
-An administrator can configure the cooldown timer with [`!set flip:wait`](set).
+### Settings
+
+*   `flip:wait`: how long (in seconds) to wait between responses in a public channel. If someone uses the `!flip` command before the waiting period is over, Wormgas will respond with a private message and report how much time is left in the waiting period.
