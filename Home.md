@@ -13,8 +13,6 @@
     *   [`!8ball`](wiki/8ball)
 *   [`flip`](wiki/flip)
     *   [`!flip`](wiki/flip)
-*   [`greet`](wiki/greet)
-    *   [`!greet`](wiki/greet)
 *   [`notify`](wiki/notify)
     *   [`!notify`](wiki/notify)
 *   [`rainwave`](wiki/rainwave)
