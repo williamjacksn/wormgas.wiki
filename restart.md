@@ -1,1 +1,0 @@
-An half-operator, operator, or owner can use the `!restart` command to restart wormgas.

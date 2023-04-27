@@ -1,1 +1,0 @@
-The `config` plugin provides the [`!set`](set) and [`!unset`](set) commands. I strongly recommend you keep this plugin loaded. You can use `!set` and `!unset` to change settings for most other plugins.
